@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Ulang Tahun Azzahra 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffc4d6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .page {
+      display: none;
+      text-align: center;
+      animation: fade 0.8s;
+    }
+    .active {
+      display: block;
+    }
+    h1, h2, h3, p {
+      color: #222;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      background: #ff4d6d;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    button:hover {
+      background: #ff1f4c;
+      transform: scale(1.05);
+    }
+    img {
+      max-width: 250px;
+      margin: 15px 0;
+      border-radius: 12px;
+    }
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Halaman 1 -->
+  <div class="page active" id="page1">
+    <img src="bear.jpg.jpg" alt="Bear lucu">
+    <h1>Selamat Ulang Tahun Azzahra 🎂🎉</h1>
+    <button onclick="nextPage(2)">Lanjut ➡️</button>
+  </div>
+
+  <!-- Halaman 2 -->
+  <div class="page" id="page2">
+    <img src="sedih.jpg.png" alt=>
+    <h2>sorry banget ya aku belum bisa kasi hadiah buat kamu di tahun ini 😭</h2>
+    <button onclick="nextPage(3)">Lanjut ➡️</button>
+  </div>
+
+  <!-- Halaman 3 -->
+  <div class="page" id="page3">
+    <img src="popoyo.jpg.jpg" alt="Popoyo">
+    <h3>aku cuma ingin mengucapkan Selamat ulang tahun ya semoga Azzahra panjang umur,di murahkan rezekinya,sehat selalu, dan makin pinter.</h3>
+     <h2>🎂🎉💖</h2>
+  </div>
+
+   <script>
+    function nextPage(n) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page' + n).classList.add('active');
+    }
+  </script>
+</body>
+</html>
